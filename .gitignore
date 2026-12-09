@@ -9,3 +9,4 @@ build/
 # and rollback evidence with personal data)
 state/
 snapshots/
+.DS_Store
